@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>りっこ28 or RADWIMPS？</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>りっこ28 or RADWIMPS？</h1>
+
+    <p id="questionTitle">このセリフはどっち？</p>
+
+　　<p id="question"></p>    <div>
+
+        <button onclick="answer('rikko')">りっこ28</button>
+        <button onclick="answer('radwimps')">RADWIMPS</button>
+    </div>
+
+    <p id="result"></p>
+
+　　<div id="extra"></div>
+
+    <p id="score">正解数：0 / 10</p>
+
+    <button id="nextButton" onclick="nextQuestion()" disabled>
+        次の問題
+    </button>
+
+    <p id="questionNumber">第1問 / 10問</p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
